@@ -2,6 +2,19 @@
 
 All notable changes to the Chord Progression Analyzer (ChordVerse) will be documented in this file.
 
+## [2026-12-04] - 2026-12-04
+
+### Features
+- Add host-gated idle GTM-5G7SFL9R and creator flywheel click event (`6885a79`)
+- Add minimalist creator attribution and tools hub links in footer (`4201686`)
+
+### Fixes
+- Bump cache-busting query to v1.9.2 in index.html (`8014441`)
+
+### Maintenance
+- Auto-sanitize privacy files and local paths (`b683e4e`)
+- Enforce GitHub Actions quota hygiene (ubuntu-latest default, concurrency, paths-ignore) (`d0951a0`)
+
 ## [2026-10-04] - 2026-10-04
 
 ### Documentation
